@@ -1,0 +1,451 @@
+2026-02-09 22:33:27.123 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=77
+2026-02-09 22:33:27.124 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.128 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=81
+2026-02-09 22:33:27.128 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.129 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=95
+2026-02-09 22:33:27.129 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.135 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=14
+2026-02-09 22:33:27.135 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.142 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=28
+2026-02-09 22:33:27.143 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.144 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=26
+2026-02-09 22:33:27.144 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.146 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=66
+2026-02-09 22:33:27.147 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.149 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=68
+2026-02-09 22:33:27.149 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.152 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=63
+2026-02-09 22:33:27.152 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.156 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=73
+2026-02-09 22:33:27.156 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.158 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=73
+2026-02-09 22:33:27.158 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.159 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:33:27.159 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.161 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=185
+2026-02-09 22:33:27.162 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.163 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:33:27.163 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: SOH
+2026-02-09 22:33:27.164 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:33:27.164 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=10
+2026-02-09 22:33:27.166 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:33:27.166 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.169 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:33:27.169 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.170 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=149
+2026-02-09 22:33:27.170 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.173 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:33:27.177 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:33:27.178 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:33:27.178 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=157
+2026-02-09 22:33:27.178 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 6 fields
+2026-02-09 22:33:27.178 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=157
+2026-02-09 22:33:27.180 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 7 fields
+2026-02-09 22:33:27.181 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=89, checksum=194
+2026-02-09 22:33:27.181 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=89
+2026-02-09 22:33:27.181 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.184 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:33:27.185 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:33:27.186 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:33:27.186 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:33:27.186 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:33:27.187 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:33:27.187 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:33:27.188 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:33:27.188 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:33:27.188 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:33:27.188 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:33:27.189 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:33:27.190 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:33:27.191 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 12 fields
+2026-02-09 22:33:27.191 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=147, checksum=085
+2026-02-09 22:33:27.191 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=147
+2026-02-09 22:33:27.191 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.193 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 7 fields
+2026-02-09 22:33:27.194 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=89, checksum=194
+2026-02-09 22:33:27.194 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=89
+2026-02-09 22:33:27.194 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.195 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 18 fields
+2026-02-09 22:33:27.195 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=179, checksum=082
+2026-02-09 22:33:27.195 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=179
+2026-02-09 22:33:27.195 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:33:27.196 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 7 fields
+2026-02-09 22:33:27.196 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=89, checksum=194
+2026-02-09 22:33:27.197 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:33:27.197 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=066
+2026-02-09 22:33:27.198 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 13 fields
+2026-02-09 22:33:27.198 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=152, checksum=167
+2026-02-09 22:33:27.200 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:33:27.200 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=066
+2026-02-09 22:34:00.490 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:34:00.494 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:34:00.515 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:34:00.515 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=157
+2026-02-09 22:34:00.516 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 6 fields
+2026-02-09 22:34:00.516 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=157
+2026-02-09 22:34:00.521 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 7 fields
+2026-02-09 22:34:00.522 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=89, checksum=194
+2026-02-09 22:34:00.522 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=89
+2026-02-09 22:34:00.522 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:34:00.531 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:34:00.532 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:34:00.533 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:34:00.534 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:34:00.535 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:34:00.537 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:34:00.537 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:34:00.537 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:34:00.538 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:34:00.538 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:34:00.538 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:34:00.539 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:34:00.539 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:34:00.541 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 12 fields
+2026-02-09 22:34:00.541 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=147, checksum=085
+2026-02-09 22:34:00.541 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=147
+2026-02-09 22:34:00.541 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:34:00.542 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 7 fields
+2026-02-09 22:34:00.542 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=89, checksum=194
+2026-02-09 22:34:00.543 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=89
+2026-02-09 22:34:00.543 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:34:00.543 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 18 fields
+2026-02-09 22:34:00.544 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=179, checksum=082
+2026-02-09 22:34:00.544 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=179
+2026-02-09 22:34:00.544 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:34:00.546 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 7 fields
+2026-02-09 22:34:00.546 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=89, checksum=194
+2026-02-09 22:34:00.547 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:34:00.548 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=066
+2026-02-09 22:34:00.549 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 13 fields
+2026-02-09 22:34:00.549 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=152, checksum=167
+2026-02-09 22:34:00.550 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:34:00.551 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=066
+2026-02-09 22:35:57.895 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=77
+2026-02-09 22:35:57.897 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:35:57.904 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=81
+2026-02-09 22:35:57.905 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:35:57.907 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=95
+2026-02-09 22:35:57.907 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:35:57.938 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=14
+2026-02-09 22:35:57.939 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:35:57.946 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=28
+2026-02-09 22:35:57.946 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:35:57.949 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=26
+2026-02-09 22:35:57.950 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:35:57.952 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=66
+2026-02-09 22:35:57.952 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:35:57.955 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=68
+2026-02-09 22:35:57.955 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:35:57.956 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=63
+2026-02-09 22:35:57.956 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:35:57.960 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=73
+2026-02-09 22:35:57.960 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:35:57.963 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=73
+2026-02-09 22:35:57.963 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:35:57.964 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:35:57.965 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:35:57.969 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=185
+2026-02-09 22:35:57.969 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:35:57.970 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:35:57.970 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: SOH
+2026-02-09 22:35:57.971 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:35:57.971 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=10
+2026-02-09 22:35:57.972 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:35:57.972 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:35:57.973 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:35:57.973 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:35:57.974 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=149
+2026-02-09 22:35:57.974 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:38:28.253 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=185
+2026-02-09 22:38:28.257 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:38:44.302 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=77
+2026-02-09 22:38:44.303 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:38:44.310 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=81
+2026-02-09 22:38:44.310 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:38:44.313 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=95
+2026-02-09 22:38:44.313 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:38:44.344 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=14
+2026-02-09 22:38:44.344 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:38:44.351 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=28
+2026-02-09 22:38:44.351 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:38:44.355 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=26
+2026-02-09 22:38:44.355 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:38:44.357 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=66
+2026-02-09 22:38:44.357 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:38:44.360 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=68
+2026-02-09 22:38:44.360 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:38:44.360 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=63
+2026-02-09 22:38:44.360 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:38:44.363 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=73
+2026-02-09 22:38:44.364 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:38:44.366 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=73
+2026-02-09 22:38:44.366 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:38:44.367 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:38:44.367 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:38:44.371 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=185
+2026-02-09 22:38:44.371 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:38:44.373 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:38:44.373 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: SOH
+2026-02-09 22:38:44.374 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:38:44.374 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=10
+2026-02-09 22:38:44.375 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:38:44.375 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:38:44.376 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:38:44.376 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:38:44.377 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=149
+2026-02-09 22:38:44.377 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:41:55.613 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=77
+2026-02-09 22:41:55.615 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:41:55.616 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:41:55.616 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=9
+2026-02-09 22:41:55.640 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=81
+2026-02-09 22:41:55.641 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:41:55.641 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:41:55.641 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=8
+2026-02-09 22:41:55.643 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=95
+2026-02-09 22:41:55.643 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:41:55.643 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:41:55.643 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=9
+2026-02-09 22:41:55.650 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=14
+2026-02-09 22:41:55.650 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:41:55.654 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=28
+2026-02-09 22:41:55.654 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:41:55.655 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=26
+2026-02-09 22:41:55.655 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:41:55.656 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=66
+2026-02-09 22:41:55.657 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:41:55.658 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=68
+2026-02-09 22:41:55.658 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:41:55.658 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=63
+2026-02-09 22:41:55.658 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:41:55.661 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=73
+2026-02-09 22:41:55.661 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:41:55.661 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=73
+2026-02-09 22:41:55.661 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:41:55.661 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=8
+2026-02-09 22:41:55.662 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:41:55.662 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:41:55.664 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=185
+2026-02-09 22:41:55.664 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:41:55.664 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:41:55.664 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=8, fields=22
+2026-02-09 22:41:55.667 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:41:55.667 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: SOH
+2026-02-09 22:41:55.667 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:41:55.667 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=10
+2026-02-09 22:41:55.667 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:41:55.668 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:41:55.668 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:41:55.668 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=10
+2026-02-09 22:41:55.669 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:41:55.669 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:41:55.669 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:41:55.669 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=10
+2026-02-09 22:41:55.670 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=149
+2026-02-09 22:41:55.670 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:41:55.670 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:41:55.670 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=D, fields=17
+2026-02-09 22:42:07.461 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=77
+2026-02-09 22:42:07.462 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.463 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:42:07.463 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=9
+2026-02-09 22:42:07.464 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=81
+2026-02-09 22:42:07.464 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.464 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:42:07.464 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=8
+2026-02-09 22:42:07.465 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=95
+2026-02-09 22:42:07.465 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.465 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:42:07.465 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=9
+2026-02-09 22:42:07.469 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=14
+2026-02-09 22:42:07.469 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.471 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=28
+2026-02-09 22:42:07.472 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.473 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=26
+2026-02-09 22:42:07.473 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.474 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=66
+2026-02-09 22:42:07.474 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.475 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=68
+2026-02-09 22:42:07.475 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.475 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=63
+2026-02-09 22:42:07.475 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.477 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=73
+2026-02-09 22:42:07.477 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.478 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=73
+2026-02-09 22:42:07.478 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.478 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=8
+2026-02-09 22:42:07.478 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:42:07.478 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.480 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=185
+2026-02-09 22:42:07.480 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.480 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:42:07.480 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=8, fields=22
+2026-02-09 22:42:07.481 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:42:07.481 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: SOH
+2026-02-09 22:42:07.481 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:42:07.481 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=10
+2026-02-09 22:42:07.481 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:42:07.481 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.482 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:42:07.482 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=10
+2026-02-09 22:42:07.482 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:42:07.482 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.482 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:42:07.482 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=10
+2026-02-09 22:42:07.482 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=149
+2026-02-09 22:42:07.482 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.483 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:42:07.483 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=D, fields=17
+2026-02-09 22:42:07.485 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:42:07.487 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:42:07.488 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:42:07.488 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=157
+2026-02-09 22:42:07.489 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 6 fields
+2026-02-09 22:42:07.489 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=157
+2026-02-09 22:42:07.490 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 7 fields
+2026-02-09 22:42:07.490 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=89, checksum=194
+2026-02-09 22:42:07.491 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=89
+2026-02-09 22:42:07.491 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.491 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:42:07.491 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=10
+2026-02-09 22:42:07.492 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:42:07.492 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:42:07.493 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:42:07.493 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:42:07.493 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:42:07.494 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:42:07.494 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:42:07.494 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:42:07.494 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:42:07.495 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:42:07.495 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:42:07.495 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:42:07.495 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:42:07.496 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 12 fields
+2026-02-09 22:42:07.496 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=147, checksum=085
+2026-02-09 22:42:07.496 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=147
+2026-02-09 22:42:07.496 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.496 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:42:07.496 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=D, fields=15
+2026-02-09 22:42:07.497 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 7 fields
+2026-02-09 22:42:07.497 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=89, checksum=194
+2026-02-09 22:42:07.497 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=89
+2026-02-09 22:42:07.497 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.497 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:42:07.497 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=10
+2026-02-09 22:42:07.497 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 18 fields
+2026-02-09 22:42:07.497 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=179, checksum=082
+2026-02-09 22:42:07.497 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=179
+2026-02-09 22:42:07.497 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:42:07.497 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:42:07.497 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=8, fields=21
+2026-02-09 22:42:07.498 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 7 fields
+2026-02-09 22:42:07.498 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=89, checksum=194
+2026-02-09 22:42:07.499 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:42:07.499 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=066
+2026-02-09 22:42:07.499 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 13 fields
+2026-02-09 22:42:07.499 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=152, checksum=167
+2026-02-09 22:42:07.500 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:42:07.500 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=066
+2026-02-09 22:44:03.425 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=77
+2026-02-09 22:44:03.427 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.427 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:44:03.427 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=9
+2026-02-09 22:44:03.428 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=81
+2026-02-09 22:44:03.428 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.428 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:44:03.428 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=8
+2026-02-09 22:44:03.429 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=95
+2026-02-09 22:44:03.429 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.429 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:44:03.429 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=9
+2026-02-09 22:44:03.432 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=14
+2026-02-09 22:44:03.432 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.433 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=28
+2026-02-09 22:44:03.434 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.434 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=26
+2026-02-09 22:44:03.434 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.435 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=66
+2026-02-09 22:44:03.435 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.435 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=68
+2026-02-09 22:44:03.435 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.436 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=63
+2026-02-09 22:44:03.436 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.437 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=73
+2026-02-09 22:44:03.438 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.438 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=73
+2026-02-09 22:44:03.438 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.438 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=8
+2026-02-09 22:44:03.438 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:44:03.438 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.440 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=185
+2026-02-09 22:44:03.440 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.440 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:44:03.440 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=8, fields=22
+2026-02-09 22:44:03.441 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:44:03.441 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: SOH
+2026-02-09 22:44:03.441 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:44:03.441 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=10
+2026-02-09 22:44:03.442 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:44:03.442 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.442 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:44:03.442 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=10
+2026-02-09 22:44:03.443 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=85
+2026-02-09 22:44:03.443 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.443 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:44:03.443 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=10
+2026-02-09 22:44:03.443 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=149
+2026-02-09 22:44:03.443 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.443 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:44:03.443 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=D, fields=17
+2026-02-09 22:44:03.447 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:44:03.449 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:44:03.450 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:44:03.450 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=157
+2026-02-09 22:44:03.450 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 6 fields
+2026-02-09 22:44:03.450 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=157
+2026-02-09 22:44:03.452 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 7 fields
+2026-02-09 22:44:03.452 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=89, checksum=194
+2026-02-09 22:44:03.452 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=89
+2026-02-09 22:44:03.452 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.453 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:44:03.453 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=10
+2026-02-09 22:44:03.454 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:44:03.455 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:44:03.456 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:44:03.456 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:44:03.457 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 4 fields
+2026-02-09 22:44:03.457 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:44:03.458 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:44:03.458 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:44:03.458 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:44:03.458 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:44:03.458 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:44:03.459 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:44:03.459 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=159
+2026-02-09 22:44:03.460 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 12 fields
+2026-02-09 22:44:03.460 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=147, checksum=085
+2026-02-09 22:44:03.460 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=147
+2026-02-09 22:44:03.460 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.460 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:44:03.460 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=D, fields=15
+2026-02-09 22:44:03.462 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 7 fields
+2026-02-09 22:44:03.462 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=89, checksum=194
+2026-02-09 22:44:03.462 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=89
+2026-02-09 22:44:03.462 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.462 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:44:03.462 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=A, fields=10
+2026-02-09 22:44:03.463 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 18 fields
+2026-02-09 22:44:03.463 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=179, checksum=082
+2026-02-09 22:44:03.463 [main] DEBUG com.fixprotocol.parser.FIXParser - Parsing FIX message: length=179
+2026-02-09 22:44:03.463 [main] DEBUG com.fixprotocol.parser.FIXParser - Detected delimiter: PIPE
+2026-02-09 22:44:03.464 [main] DEBUG com.fixprotocol.parser.FIXParser - Message validation passed
+2026-02-09 22:44:03.464 [main] DEBUG com.fixprotocol.parser.FIXParser - Successfully parsed message: type=8, fields=21
+2026-02-09 22:44:03.464 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 7 fields
+2026-02-09 22:44:03.465 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=89, checksum=194
+2026-02-09 22:44:03.465 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:44:03.465 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=066
+2026-02-09 22:44:03.466 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 13 fields
+2026-02-09 22:44:03.466 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=152, checksum=167
+2026-02-09 22:44:03.466 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Building FIX message with 5 fields
+2026-02-09 22:44:03.467 [main] DEBUG com.fixprotocol.parser.FIXBuilder - Built message: length=77, checksum=066
